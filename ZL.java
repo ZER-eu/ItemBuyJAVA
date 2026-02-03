@@ -29,14 +29,13 @@ public class ZerLearning {
         System.out.print("Have you paid for your order? (true/false) ");
         hasPaid = scanner.nextBoolean();
 
-        ß
+        
         total = price * quantity;
 
         if (hasDonated) {
             total += donationAmount;
         }
 
-       ß
         System.out.println("\n===== RECEIPT =====");
         System.out.println("Item: " + item);
         System.out.println("Quantity: " + quantity);
@@ -47,7 +46,6 @@ public class ZerLearning {
         System.out.printf("Total: $%.2f%n", total);
         System.out.println("===================");
 
-       ß
         if (hasPaid) {
             System.out.println("Payment Status: Paid");
             System.out.println("Thank you for your order! Have a nice day.");
